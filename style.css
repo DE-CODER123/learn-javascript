@@ -1,0 +1,307 @@
+/* body {
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+  font-size: 2em;
+} */
+/* counterProgram.js */
+/* 
+#counterLabel {
+  display: block;
+  text-align: center;
+  font-size: 10em;
+}
+
+#buttonContainer {
+  text-align: center;
+}
+.button {
+  margin: auto;
+  padding: 10px 20px;
+  font-size: 1em;
+  color: white;
+  background-color: hsl(214, 100%, 74%);
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background-color 0.25s;
+}
+.button:hover {
+  background-color: hsl(214, 100%, 56%);
+} */
+
+/* random number generator */
+/* body{
+    text-align: center;
+}
+#font-size{
+    font-size: 3em;
+    padding: 5px 25px;
+    border-radius: 5px;
+}
+#myLabel{
+    font-size: 3em;
+} */
+
+/* tempconvert.js */
+/* body{
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: hsl(0, 0%, 75%);
+}
+
+h1{
+  color: rgb(134, 134, 255);
+}
+form{
+  background-color: white;
+  text-align: center;
+  max-width: 450px;
+  margin: auto;
+  padding: 25px;
+  border-radius: 10px;
+  box-shadow: 5px 5px 15px hsla(0, 50%, 57%, 0.3);
+}
+
+#textBox{
+  width: 50%;
+  text-align: center;
+  font-size: 2em;
+  border: 2px solid black;
+  border-radius: 4px;
+  margin-bottom: 15px;
+}
+label{
+  font-size: 1.5em;
+  font-weight: bold;
+}
+button{
+  margin-top:15px;
+  background-color: red;
+  color: white;
+  border: none;
+  padding: 10px;
+  width: 50%;
+  border-radius: 5px;
+  box-shadow: 5px 5px 15px hsla(0, 100%, 50%, 0.3);
+}
+button:hover{
+  background-color: rgb(0, 255, 0);
+  cursor: pointer;
+  box-shadow: 5px 5px 15px hsl(111, 99%, 49%, 0.3);
+}
+#result{
+  font-size: 1.5em;
+  font-weight: bold;
+} */
+
+
+/* dice roller.js */
+/* #container{
+  font-family: Arial, Helvetica, sans-serif;
+  text-align: center;
+  font-size: 2rem;
+  font-weight: bold;
+}
+button{
+  font-size: 1.5rem;
+  padding: 10px 15px;
+  border: none;
+  border-radius: 10px;
+  background-color: rgb(4, 153, 252);
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+}
+button:hover{
+  background-color: rgb(67, 154, 211);
+}
+input{
+  font-size: 2rem;
+  width: 150px;
+  text-align: center;
+  font-weight: bold;
+}
+#diceResult{
+  margin: 25px;
+}
+#diceImage img{
+  width: 150px;
+} */
+
+/* setTimeout.js */
+/* #start{
+  color: white;
+  background-color: green;
+  border: none;
+  padding: 10px 20px;
+}
+#end{
+  color: white;
+  background-color: red;
+  border: none;
+  padding: 10px 20px;
+}
+#start:hover, #end:hover{
+  background-color: orange;
+  cursor: pointer;
+  border-radius: 10px;
+} */
+
+/* compound interest calculator */
+/* body{
+  font-family: sans-serif;
+  background-color: rgb(228, 228, 228);
+}
+h1{
+  color: rgb(241, 134, 92);
+  font-size: 3em;
+  text-align: center;
+}
+form{
+  background-color: white;
+  max-width: 350px;
+  padding: 25px;
+  margin: auto;
+  border-radius: 10px;
+  box-shadow: 5px 5px 10px rgba(0, 0, 0, 0.438);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+label{
+  font-size: 2em;
+  font-weight: bold;
+}
+input{
+  width: 50%;
+  text-align: center;
+  font-size: 2em;
+  border: 2px solid rgb(230, 230, 230);
+  border-radius: 5px;
+  margin-top: 5px;
+  margin-bottom: 15px;
+}
+button{
+  background-color: rgb(62, 252, 62);
+  color: white;
+  font-size: 1.5em;
+  border: none;
+  border-radius: 5px;
+  padding: 10px 15px;
+  cursor: pointer;
+}
+button:hover{
+  background-color: rgb(22, 104, 15);
+  border-radius: 20px;
+}
+#total{
+  font-size: 2em;
+}
+#total-amt{
+  color: rgb(0, 122, 0);
+  font-weight: bold;
+} */
+
+/* digital clock.js */
+/* body{
+  background-image: url('https://tse1.mm.bing.net/th/id/OIP.9_StZPpMAWpLc3WY3aRogQHaE7?rs=1&pid=ImgDetMain&o=7&rm=3');
+  margin: 0;
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+#clock-container{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+#clock, #date{
+  font-family: monospace;
+  font-size: 36px;
+  font-weight: bold;
+  text-align: center;
+  color: white;
+  -webkit-backdrop-filter: blur(5px);
+  backdrop-filter: blur(5px);
+  width: 100%;
+  background-color: rgba(188, 188, 188, 0.112);
+} */
+
+/* calculator.js */
+/* body{
+  margin: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background-color: hsl(0, 0%, 25%);
+}
+#calculator{
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: hsl(0, 0%, 15%);
+  border-radius: 15px;
+  max-width: 500px;
+  overflow: hidden;
+}
+#display{
+  width: 100%;
+  padding: 25px;
+  font-size: 5rem;
+  text-align: left;
+  border: none;
+  background-color: hsl(0, 0% 100%);
+}
+#keys{
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 10px;
+  padding: 25px;
+}
+button{
+  width: 100px;
+  height: 100px;
+  border-radius: 50px;
+  border: none;
+  background-color: hsl(0, 0%, 30%);
+  color: white;
+  font-size: 3rem;
+  font-weight: bold;
+  cursor: pointer;
+}
+button:hover{
+  background-color: hsl(0, 0%, 50%);
+}
+button:active{
+  background-color: hsl(0, 0%, 70%);
+}
+.operator-btn{
+  background-color: hsl(35, 100%, 62%);
+}
+.operator-btn:hover{
+  background-color: hsl(35, 100%, 50%);
+}
+
+.operator-btn:active{
+  background-color: hsl(33, 100%, 52%);
+} */
+/* mouse  navigator */
+/* #myBox{
+  background-color: lightgreen;
+  width: 300px;
+  height: 300px;
+  font-size: 4.1rem;
+  font-weight: bold;
+  display: flex;
+  text-align: center;
+  align-items: center;
+}
+#myButton{
+  font-size: 3rem;
+} */
+/* key event */
+/* #myBox{
+  background-color: lightblue;
+  width: 200px;
+  height: 200px;
+  font-size: 7.5em;
+  display: flex;
+  align-items: center;
+  position: relative;
+} */
